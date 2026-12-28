@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    New_Job_2026_12_28_16_41_40:
+      name: New Job 2026-12-28 16:41:40
+      tasks:
+        - task_key: dab_job
+          notebook_task:
+            notebook_path: ../../src/notebooks/data_ingestion.ipynb
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
